@@ -21,6 +21,7 @@ All free code from my videos lives in one repo: **[Sicscod/drops](https://github
 
 | # | Drop | What it is |
 |---|------|-----------|
+| 57 | 😩 [**Center the Div**](https://github.com/Sicscod/drops/tree/main/57-center-the-div) | a div that refuses to be centered |
 | 56 | 🗑️ [**Can't Delete You**](https://github.com/Sicscod/drops/tree/main/56-cant-delete-you) | the trash refuses to delete her photo |
 | 55 | 📦 [**npm install**](https://github.com/Sicscod/drops/tree/main/55-npm-install) | node_modules heavier than the sun 📦 |
 | 54 | ☀️ [**Love Forecast**](https://github.com/Sicscod/drops/tree/main/54-love-forecast) | weather app: alone −12°, with them 36.6° ☀️ |
