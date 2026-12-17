@@ -21,6 +21,7 @@ All free code from my videos lives in one repo: **[Sicscod/drops](https://github
 
 | # | Drop | What it is |
 |---|------|-----------|
+| 58 | 🫣 [**Autocorrect Knows**](https://github.com/Sicscod/drops/tree/main/58-autocorrect-knows) | autocorrect won't let you say friends |
 | 57 | 😩 [**Center the Div**](https://github.com/Sicscod/drops/tree/main/57-center-the-div) | a div that refuses to be centered |
 | 56 | 🗑️ [**Can't Delete You**](https://github.com/Sicscod/drops/tree/main/56-cant-delete-you) | the trash refuses to delete her photo |
 | 55 | 📦 [**npm install**](https://github.com/Sicscod/drops/tree/main/55-npm-install) | node_modules heavier than the sun 📦 |
