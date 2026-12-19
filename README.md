@@ -21,6 +21,7 @@ All free code from my videos lives in one repo: **[Sicscod/drops](https://github
 
 | # | Drop | What it is |
 |---|------|-----------|
+| 60 | 💗 [**Year Wrapped**](https://github.com/Sicscod/drops/tree/main/60-year-wrapped) | your year wrapped, top artist: her |
 | 59 | 🤷 [**Works on My Machine**](https://github.com/Sicscod/drops/tree/main/59-works-on-my-machine) | prod is on fire, so docker ships your laptop |
 | 58 | 🫣 [**Autocorrect Knows**](https://github.com/Sicscod/drops/tree/main/58-autocorrect-knows) | autocorrect won't let you say friends |
 | 57 | 😩 [**Center the Div**](https://github.com/Sicscod/drops/tree/main/57-center-the-div) | a div that refuses to be centered |
