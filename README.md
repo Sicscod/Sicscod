@@ -21,6 +21,7 @@ All free code from my videos lives in one repo: **[Sicscod/drops](https://github
 
 | # | Drop | What it is |
 |---|------|-----------|
+| 77 | 🌕 [**moon.js**](https://github.com/Sicscod/drops/tree/main/77-moon-js) | A full moon rises over the sea and writes a name on the water. |
 | 76 | 🐱 [**Nine Lives**](https://github.com/Sicscod/drops/tree/main/76-nine-lives) | A dating app for cats, where two hearts crash into one. |
 | 75 | 🐈 [**cat.js**](https://github.com/Sicscod/drops/tree/main/75-cat-js) | A cat in the dark that ignores you until you say fish. |
 | 74 | 🦆 [**What to Wear**](https://github.com/Sicscod/drops/tree/main/74-what-to-wear) | Swipe the weather and a small duck changes its outfit. |
