@@ -21,6 +21,7 @@ All free code from my videos lives in one repo: **[Sicscod/drops](https://github
 
 | # | Drop | What it is |
 |---|------|-----------|
+| 74 | 🦆 [**What to Wear**](https://github.com/Sicscod/drops/tree/main/74-what-to-wear) | Swipe the weather and a small duck changes its outfit. |
 | 73 | 🪼 [**jellyfish.js**](https://github.com/Sicscod/drops/tree/main/73-jellyfish-js) | A jellyfish made of letters that lights up the deep sea. |
 | 72 | 💿 [**Side A**](https://github.com/Sicscod/drops/tree/main/72-side-a) | A music player where the cover opens and the needle drops. |
 | 71 | 💚 [**matrix.js**](https://github.com/Sicscod/drops/tree/main/71-matrix-js) | Green code rain that finds a name and falls around it. |
