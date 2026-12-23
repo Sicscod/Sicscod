@@ -21,6 +21,7 @@ All free code from my videos lives in one repo: **[Sicscod/drops](https://github
 
 | # | Drop | What it is |
 |---|------|-----------|
+| 64 | 🔢 [**Four Digits**](https://github.com/Sicscod/drops/tree/main/64-four-digits) | A code screen where the four digits bounce, melt together and unlock the app. |
 | 63 | ❤️‍🔥 [**heart.js**](https://github.com/Sicscod/drops/tree/main/63-heart-js) | a beating 3D heart built from the name you type |
 | 62 | 🏔️ [**Ridge**](https://github.com/Sicscod/drops/tree/main/62-ridge) | fingerprint login that turns into a mountain sunrise |
 | 61 | 🍪 [**Reject All**](https://github.com/Sicscod/drops/tree/main/61-reject-all) | a cookie banner that won't take no |
