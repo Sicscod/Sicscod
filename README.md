@@ -21,6 +21,7 @@ All free code from my videos lives in one repo: **[Sicscod/drops](https://github
 
 | # | Drop | What it is |
 |---|------|-----------|
+| 70 | 🧾 [**Paid**](https://github.com/Sicscod/drops/tree/main/70-paid) | Slide to pay: the card dives into the slot and a paper receipt prints out. |
 | 69 | 🌹 [**rose.js**](https://github.com/Sicscod/drops/tree/main/69-rose-js) | A rose made of letters that blooms from a name. |
 | 68 | 🌄 [**Slow Evening**](https://github.com/Sicscod/drops/tree/main/68-slow-evening) | Drag the sun and the whole valley goes from morning to a starry night. |
 | 67 | 🕳️ [**blackhole.js**](https://github.com/Sicscod/drops/tree/main/67-blackhole-js) | A black hole made of letters that eats whatever you type. |
