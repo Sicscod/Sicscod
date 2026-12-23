@@ -21,6 +21,7 @@ All free code from my videos lives in one repo: **[Sicscod/drops](https://github
 
 | # | Drop | What it is |
 |---|------|-----------|
+| 66 | 🍔 [**Hot in 12**](https://github.com/Sicscod/drops/tree/main/66-hot-in-12) | An order button that turns into a road, and a scooter that brings the burger. |
 | 65 | 🐉 [**dragon.js**](https://github.com/Sicscod/drops/tree/main/65-dragon-js) | A dragon made of letters that hears the word "bug" and burns it. |
 | 64 | 🔢 [**Four Digits**](https://github.com/Sicscod/drops/tree/main/64-four-digits) | A code screen where the four digits bounce, melt together and unlock the app. |
 | 63 | ❤️‍🔥 [**heart.js**](https://github.com/Sicscod/drops/tree/main/63-heart-js) | a beating 3D heart built from the name you type |
