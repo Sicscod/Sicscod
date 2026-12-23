@@ -21,6 +21,7 @@ All free code from my videos lives in one repo: **[Sicscod/drops](https://github
 
 | # | Drop | What it is |
 |---|------|-----------|
+| 72 | 💿 [**Side A**](https://github.com/Sicscod/drops/tree/main/72-side-a) | A music player where the cover opens and the needle drops. |
 | 71 | 💚 [**matrix.js**](https://github.com/Sicscod/drops/tree/main/71-matrix-js) | Green code rain that finds a name and falls around it. |
 | 70 | 🧾 [**Paid**](https://github.com/Sicscod/drops/tree/main/70-paid) | Slide to pay: the card dives into the slot and a paper receipt prints out. |
 | 69 | 🌹 [**rose.js**](https://github.com/Sicscod/drops/tree/main/69-rose-js) | A rose made of letters that blooms from a name. |
